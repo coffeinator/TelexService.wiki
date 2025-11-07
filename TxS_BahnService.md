@@ -2,7 +2,7 @@
 
 With this service you can search for departures and connections.
 
-At first you get a greeting message, then the own WRU-id is send and your WRU-id is requested automatically. (You don't need to confirm. After 1s of no input, it is assumed that the WRU-id is sent. So the service is moving on automatically.)
+At first you get a greeting message, then the services WRU-id is sent and your WRU-id is requested automatically. (You don't need to confirm. After 1s of no input, it is assumed that the WRU-id is sent completely. So the service is moving on automatically.)
 Then you are in the [Main menu](#main-menu).
 
 ## Menus
@@ -56,7 +56,7 @@ You will be asked for:
 - if you search departure or arrival time
 - time (Dialog: [time](#Time))
 
-After this you are in the options menu where you can set additional options, start the search or just cancel.
+After this you are in the **options menu** where you can set additional options, start the search or just cancel.
 - s = abfrage starten ([request connections](request-connections))
 - x = zurück zum Hauptmenü (back to [main manu](#Main-menu); not listed as option, but usable.)
 - o = print possible search options
@@ -77,7 +77,7 @@ The search options/parameters are:
 - 7 = Station als Zwischenhalt vermeiden
 
 #### request connections
-This will print you a list of possible connection.
+This will print you a list of possible connections.
 Example:
 ```
 gefundene verbindungen 06.11.2025 ab 15:17
@@ -91,7 +91,7 @@ freiburg hauptbahnhof           -                       koeln hbf
 (=========================== ice 104 ===========================)
 ```
 The count of found connections vary from time to time.  
-After this you get a menu where you can either get more details for a connection, search for later or earlier connections or just go back to the main menu.
+After this you get a **connections menu** where you can either get more details for a connection, search for later or earlier connections or just go back to the main menu.
 - x = back to [main menu](#Main-menu)
 - s = spaeter (search for later connections)*
 - f = frueher (search for earlier connections)*
@@ -99,6 +99,7 @@ After this you get a menu where you can either get more details for a connection
   After printing details you are back in this menu.
 
 *) Be aware of that this will also print the connections already printed!!! Maybe I can fix this later…
+It probably makes more sense to got back to main menu and restart with "vo".
 
 #### connection detail info
 Example
